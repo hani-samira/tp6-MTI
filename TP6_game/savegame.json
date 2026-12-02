@@ -1,0 +1,25 @@
+{
+  "high_score": 1347,
+  "coins": 115,
+  "unlocks": [
+    "Bullet",
+    "Fireball",
+    "Ice Gun"
+  ],
+  "upgrades": {
+    "hp": 2,
+    "speed": 1,
+    "damage": 1,
+    "fire_rate": 0,
+    "magnet": 5
+  },
+  "has_run": false,
+  "game_level": 1,
+  "player_level": 1,
+  "xp": 0,
+  "score": 0,
+  "master_volume": 0.7,
+  "music_volume": 0.1,
+  "sfx_volume": 0.8,
+  "show_fps": true
+}
